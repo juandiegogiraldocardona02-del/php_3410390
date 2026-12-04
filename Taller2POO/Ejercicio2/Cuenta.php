@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Clase Cuenta - Ejercicios 2 y 3 del taller de POO.
+ * Clase Cuenta - Ejercicio 2 del taller de POO.
  *
  * Atributos: número de cuenta, nombre del titular, saldo y tipo de cuenta.
  * Incluye operaciones de ingreso, retiro, pago de factura y transferencia.

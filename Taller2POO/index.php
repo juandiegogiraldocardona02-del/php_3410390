@@ -33,15 +33,6 @@
                 </p>
                 <a class="btn" href="Ejercicio2/index.php">Abrir ejercicio</a>
             </div>
-
-            <div class="card">
-                <h3>Ejercicio 3: Cuentas en sesión</h3>
-                <p class="ayuda">
-                    Igual al ejercicio anterior, pero las cuentas se guardan como objetos
-                    dentro de <code>$_SESSION['cuentas']</code> y conservan su saldo.
-                </p>
-                <a class="btn" href="Ejercicio3/index.php">Abrir ejercicio</a>
-            </div>
         </div>
     </main>
 </body>

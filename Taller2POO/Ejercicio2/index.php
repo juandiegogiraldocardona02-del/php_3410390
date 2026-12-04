@@ -16,7 +16,6 @@
             <h1>Crear cuenta</h1>
             <p class="ayuda">
                 En este ejercicio la cuenta vive solo durante la petición actual.
-                El Ejercicio 3 guarda las cuentas en una variable de sesión.
             </p>
 
             <form action="procesar.php" method="post">
